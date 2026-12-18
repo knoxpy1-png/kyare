@@ -13,9 +13,7 @@ from datetime import datetime, timezone, timedelta
 # --- BOT CONFIGURATION ---
 OWNER_ID = 1231812641799012425
 PREFIX = "-"
-TOKENS = [
-    "50239048706%3ATlxCGZe48gj1Jx%3A19%3AAYl4If5dswcsQxnOdt9wo5fkSEh7J8tCBObBEtnYMg",
-    "50239048706%3AyJ2u2j4czuz8tc%3A27%3AAYkkg4mfGC56fy51rSIsciq0WsL3srmlboPIAYd3Qg"
+TOKENS = [os.getenv("TOKEN1")]
 ]
 
 active_clients = []
