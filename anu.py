@@ -616,7 +616,7 @@ async def _api_name_gc(channel_id, headers, name):
 # --- hooks ---
 
 # on_ready / on_message are attached per-token in _attach_runtime()
-async def _on_ready_factory(b):
+def _on_ready_factory(b):
     async def on_ready():
         if b not in _clients:
             _clients.append(b)
