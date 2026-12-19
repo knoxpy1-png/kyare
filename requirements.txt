@@ -1,2 +1,2 @@
-requests
-websocket-client
+discord.py-self==2.0.0
+aiohttp>=3.9.0
