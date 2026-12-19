@@ -250,7 +250,6 @@ bot = commands.Bot(
     command_prefix=_prefix_for,
     self_bot=True,
     help_command=None,
-    intents=discord.Intents.all(),
 )
 
 def require_acl():
