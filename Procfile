@@ -1,1 +1,1 @@
-worker: python3 anu.py
+worker: python3 rudx.py
