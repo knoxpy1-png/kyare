@@ -1,1 +1,1 @@
-worker: python3 v5.py
+worker: python3 anu.py
