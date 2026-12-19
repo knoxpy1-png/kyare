@@ -20,7 +20,7 @@ OWNER_USERNAME = "2xcrtdl._"
 OWNER_ID = "1231812641799012425"
 
 # ==================== MULTI-TOKEN CONFIGURATION ====================
-TOKENS =  [os.getenv("TOKEN1")
+TOKENS =  [os.getenv("TOKEN1")]
 
 TOKENS = [t for t in TOKENS if t and t.strip() and not t.startswith('.')]
 
