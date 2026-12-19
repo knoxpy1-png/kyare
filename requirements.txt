@@ -1,2 +1,2 @@
-discord.py-self
-aiohttp
+requests
+websocket-client
